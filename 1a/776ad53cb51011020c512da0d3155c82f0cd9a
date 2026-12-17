@@ -1,0 +1,27 @@
+third_party/3gpp-scout/CHANGELOG.md
+  s_f3684c309b43d0::t_08fbbbefcbed0d 5-9
+third_party/3gpp-scout/README.md
+  s_f3684c309b43d0::t_5ed6158b7542a4 34-37,41-43
+  s_f3684c309b43d0::t_a33667464e4670 44
+third_party/3gpp-scout/.cursor-plugin/plugin.json
+  s_f3684c309b43d0::t_9c537c25adfb7c 34
+  s_f3684c309b43d0::t_431fdb734f4684 4
+third_party/3gpp-scout/skills/3gpp-scout/SKILL.md
+  s_f3684c309b43d0::t_9be703f9b00dac 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1a776ad53cb51011020c512da0d3155c82f0cd9a",
+  "prompts": {},
+  "sessions": {
+    "s_f3684c309b43d0": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "bc-c355cc5a-3484-54a7-8c0d-7b2eb06ee9e0",
+        "model": "claude-opus-5-5-medium"
+      },
+      "human_author": "Chris Acker <christopheracker1@gmail.com>"
+    }
+  }
+}
